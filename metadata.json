@@ -1,0 +1,8 @@
+{
+  "name": "Remix Real Estate Web App",
+  "description": "High-end international real estate platform, luxury property portal, client submissions, CRM, HRM, and property services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
